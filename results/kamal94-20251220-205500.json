@@ -1,0 +1,22 @@
+{
+  "participants": {
+    "player_1": "019b3d71-a91e-70d1-a207-a7255fde0483",
+    "player_2": "019b3d7b-3116-7182-8b45-e52205951993"
+  },
+  "results": [
+    {
+      "winner": "player_1",
+      "detail": {
+        "final_wealth": {
+          "player_1": 105,
+          "player_2": 103
+        },
+        "final_health": {
+          "player_1": 100,
+          "player_2": 100
+        },
+        "turns_played": 1
+      }
+    }
+  ]
+}
