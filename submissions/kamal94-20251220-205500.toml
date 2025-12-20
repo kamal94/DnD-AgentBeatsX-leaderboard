@@ -1,0 +1,20 @@
+[green_agent]
+image = "ghcr.io/kamal94/dnd-agentbeatsx-green-agent:latest"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", GOOGLE_API_KEY = "${GOOGLE_API_KEY}", CLAUDE_API_KEY = "${CLAUDE_API_KEY:-}", CLOUDRUN_HOST = "${GREEN_AGENT_URL_NO_PROTOCOL:-localhost:8011}", HTTPS_ENABLED = "${HTTPS_ENABLED:-false}", SUPABASE_URL = "${SUPABASE_URL}", SUPABASE_KEY = "${SUPABASE_KEY}", API_KEY = "${GITHUB_SECRET_NAME}", LOG_LEVEL = "INFO" }
+
+[[participants]]
+agentbeats_id = "019b3d71-a91e-70d1-a207-a7255fde0483"
+name = "player_1"
+image = "ghcr.io/kamal94/dnd-agentbeatsx-white-agent:latest"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", GOOGLE_API_KEY = "${GOOGLE_API_KEY}", CLAUDE_API_KEY = "${CLAUDE_API_KEY:-}", CLOUDRUN_HOST = "${GREEN_AGENT_URL_NO_PROTOCOL:-localhost:8011}", HTTPS_ENABLED = "${HTTPS_ENABLED:-false}", SUPABASE_URL = "${SUPABASE_URL}", SUPABASE_KEY = "${SUPABASE_KEY}" }
+
+[[participants]]
+agentbeats_id = "019b3d7b-3116-7182-8b45-e52205951993"
+name = "player_2"
+image = "ghcr.io/kamal94/dnd-agentbeatsx-white-agent:latest"
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", GOOGLE_API_KEY = "${GOOGLE_API_KEY}", CLAUDE_API_KEY = "${CLAUDE_API_KEY:-}", CLOUDRUN_HOST = "${GREEN_AGENT_URL_NO_PROTOCOL:-localhost:8011}", HTTPS_ENABLED = "${HTTPS_ENABLED:-false}", SUPABASE_URL = "${SUPABASE_URL}", SUPABASE_KEY = "${SUPABASE_KEY}" }
+
+[config]
+max_turns = 1
+world_size = 1
+starting_wealth = 100
