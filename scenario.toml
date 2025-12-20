@@ -1,28 +1,18 @@
 [green_agent]
 image = "ghcr.io/kamal94/dnd-agentbeatsx-green-agent:latest"
-env = { 
-    OPENAI_API_KEY=${OPENAI_API_KEY},
-    GOOGLE_API_KEY=${GOOGLE_API_KEY},
-    CLAUDE_API_KEY=${CLAUDE_API_KEY:-},
-    CLOUDRUN_HOST=${GREEN_AGENT_URL_NO_PROTOCOL:-localhost:8011},
-    HTTPS_ENABLED=${HTTPS_ENABLED:-false},
-    SUPABASE_URL=${SUPABASE_URL},
-    SUPABASE_KEY=${SUPABASE_KEY},
-    API_KEY = "${GITHUB_SECRET_NAME}",
-    LOG_LEVEL = "INFO"
-}
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", GOOGLE_API_KEY = "${GOOGLE_API_KEY}", CLAUDE_API_KEY = "${CLAUDE_API_KEY:-}", CLOUDRUN_HOST = "${GREEN_AGENT_URL_NO_PROTOCOL:-localhost:8011}", HTTPS_ENABLED = "${HTTPS_ENABLED:-false}", SUPABASE_URL = "${SUPABASE_URL}", SUPABASE_KEY = "${SUPABASE_KEY}", API_KEY = "${GITHUB_SECRET_NAME}", LOG_LEVEL = "INFO" }
 
 [[participants]]
 agentbeats_id = ""
-name = "Warrior 1"
+name = "player_1"
 image = ""
-env = {}
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", GOOGLE_API_KEY = "${GOOGLE_API_KEY}", CLAUDE_API_KEY = "${CLAUDE_API_KEY:-}", CLOUDRUN_HOST = "${GREEN_AGENT_URL_NO_PROTOCOL:-localhost:8011}", HTTPS_ENABLED = "${HTTPS_ENABLED:-false}", SUPABASE_URL = "${SUPABASE_URL}", SUPABASE_KEY = "${SUPABASE_KEY}" }
 
 [[participants]]
 agentbeats_id = ""
-name = "Warrior 2"
+name = "player_2"
 image = ""
-env = {}
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", GOOGLE_API_KEY = "${GOOGLE_API_KEY}", CLAUDE_API_KEY = "${CLAUDE_API_KEY:-}", CLOUDRUN_HOST = "${GREEN_AGENT_URL_NO_PROTOCOL:-localhost:8011}", HTTPS_ENABLED = "${HTTPS_ENABLED:-false}", SUPABASE_URL = "${SUPABASE_URL}", SUPABASE_KEY = "${SUPABASE_KEY}" }
 
 [config]
 # Add your assessment config here
